@@ -1,0 +1,14 @@
+{
+  "name": "proyecto-js",
+  "version": "1.0.0",
+  "description": "Analizador de gastos en JavaScript",
+  "main": "main.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
